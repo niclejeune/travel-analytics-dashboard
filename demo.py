@@ -47,11 +47,13 @@ def main():
     print("4. Analyze the interactive charts")
     
     print("\n📋 Expected CSV Format:")
-    print("Your CSV should include columns for:")
-    print("• Variables (TAM, growth rates, etc.)")
-    print("• Calculated results (users, revenue)")
-    print("• Revenue streams (commissions, fees)")
-    print("• Year-by-year projections")
+    print("Option 1: Single CSV with columns:")
+    print("• metric, value, description")
+    print("Option 2: Multiple CSV files:")
+    print("• business_metrics.csv - Core parameters")
+    print("• user_funnel.csv - User conversion data")
+    print("• revenue_streams.csv - Revenue breakdown")
+    print("• year_projections.csv - 5-year projections")
     
     print("\n🌐 Use Cases:")
     print("• Travel platform startups")

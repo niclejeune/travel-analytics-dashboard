@@ -76,38 +76,49 @@ travel-revenue-dashboard/
 
 ## 📋 Expected CSV Format
 
-Your CSV should contain these key sections:
+The dashboard supports two CSV formats:
 
-### Variables & Values
-- Total Addressable Audience (TAM)
-- Average Trips per User per Year
-- Average Ticket Value (€)
-- Reachable Market %
-- User Engagement %
-- Booking Conversion %
-- Transport Commission %
-- Insurance Commission %
-- Annual Growth Rate %
-- CAC per User (€)
+### Option 1: Single CSV File
+Upload one CSV with columns:
+- `metric` - Metric name (e.g., 'tam', 'avg_trips', 'revenue_year1')
+- `value` - Numeric value
+- `description` - Description of the metric
 
-### Calculated Results
-- Reachable Audience
-- Engaged Users
-- Bookers
-- Total Booking Users
-- Gross Transaction Volume (GTV)
+### Option 2: Multiple CSV Files (Recommended)
+Use separate files for different data types:
 
-### Revenue Streams
-- Transport Commission
-- Insurance Commission
-- Fintech Affiliate Revenue
-- Total Revenue (Year 1)
-- Gross Profit
+**`business_metrics.csv`** - Core business parameters:
+- `tam` - Total Addressable Market
+- `avg_trips` - Average trips per user per year
+- `avg_ticket` - Average ticket value (€)
+- `reachable_market_pct` - Reachable market percentage
+- `user_engagement_pct` - User engagement percentage
+- `booking_conversion_pct` - Booking conversion percentage
+- `transport_commission_pct` - Transport commission percentage
+- `insurance_commission_pct` - Insurance commission percentage
+- `annual_growth_rate_pct` - Annual growth rate percentage
+- `cac_per_user` - Cost of acquisition per user (€)
 
-### Year Projections
-- Year-by-year user growth
-- Revenue projections
-- Growth rates
+**`user_funnel.csv`** - User conversion data:
+- `tam` - Total Addressable Market
+- `reachable_audience` - Reachable Audience
+- `engaged_users` - Engaged Users
+- `bookers` - Bookers
+- `total_booking_users` - Total Booking Users
+
+**`revenue_streams.csv`** - Revenue breakdown:
+- `transport_commission` - Transport Commission Revenue (€)
+- `insurance_commission` - Insurance Commission Revenue (€)
+- `fintech_affiliate` - Fintech Affiliate Revenue (€)
+- `total_revenue_year1` - Total Revenue Year 1 (€)
+- `gross_profit` - Gross Profit (€)
+
+**`year_projections.csv`** - 5-year projections:
+- `year` - Year (1-5)
+- `users` - Number of users
+- `revenue` - Revenue in €
+- `growth_rate` - Growth rate percentage
+- `notes` - Description
 
 ## 🎯 Use Cases
 
