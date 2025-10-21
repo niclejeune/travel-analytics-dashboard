@@ -444,7 +444,10 @@ if 'year_projections' in metrics and metrics['year_projections']:
 
 # Show raw CSV data
 with st.expander("📋 View Raw CSV Data"):
-    st.dataframe(df, use_container_width=True)
+    if uploaded_file is not None:
+        st.dataframe(load_csv(uploaded_file), use_container_width=True)
+    else:
+        st.info("Upload a CSV file to view raw data here")
 
 st.markdown("---")
 st.caption("© 2025 Nomad Travel Intelligence — Streamlit Dashboard Prototype")
